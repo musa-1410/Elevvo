@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <form id="contactForm" class="contact-form" novalidate>
+            <h2>Get in Touch</h2>
+            <p>We'd love to hear from you. Please fill out the form below.</p>
+
+            <div class="input-group">
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" name="fullName" placeholder="John Doe">
+                <small class="error-msg">Full Name is required</small>
+            </div>
+
+            <div class="input-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com">
+                <small class="error-msg">Please enter a valid email address</small>
+            </div>
+
+            <div class="input-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="Project Inquiry">
+                <small class="error-msg">Subject is required</small>
+            </div>
+
+            <div class="input-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Type your message here..."></textarea>
+                <small class="error-msg">Message cannot be empty</small>
+            </div>
+
+            <button type="submit" class="submit-btn">Send Message</button>
+            
+            <div id="successMessage" class="success-message">
+                Message sent successfully!
+            </div>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

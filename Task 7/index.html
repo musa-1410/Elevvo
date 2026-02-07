@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="weather-container">
+        <header class="search-box">
+            <input type="text" id="cityInput" placeholder="Enter city name...">
+            <button id="searchBtn">Search</button>
+            <button id="locationBtn" title="Use Current Location">📍</button>
+        </header>
+
+        <div id="statusMessage" class="status-message hidden">Loading...</div>
+
+        <main id="weatherDisplay" class="hidden">
+            <div class="current-weather">
+                <h2 id="cityName">New York, US</h2>
+                <div class="weather-main">
+                    <img id="weatherIcon" src="" alt="Weather Icon">
+                    <h1 id="temperature">24°C</h1>
+                </div>
+                <p id="description">Scattered Clouds</p>
+                
+                <div class="details-grid">
+                    <div class="detail-card">
+                        <span>Humidity</span>
+                        <strong id="humidity">45%</strong>
+                    </div>
+                    <div class="detail-card">
+                        <span>Wind Speed</span>
+                        <strong id="windSpeed">12 km/h</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="forecast-section">
+                <h3>3-Day Forecast</h3>
+                <div class="forecast-grid" id="forecastGrid">
+                    </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

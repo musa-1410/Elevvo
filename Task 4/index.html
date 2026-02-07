@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Blog</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1 class="blog-title">The Daily Explorer</h1>
+        <p class="blog-subtitle">Stories about Tech, Travel, and Food</p>
+    </header>
+
+    <section class="controls-container">
+        <div class="search-wrapper">
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+            <input type="text" id="searchInput" placeholder="Search posts by title...">
+        </div>
+
+        <div class="filter-buttons" id="filterContainer">
+            <button class="filter-btn active" data-category="All">All</button>
+            <button class="filter-btn" data-category="Tech">Tech</button>
+            <button class="filter-btn" data-category="Travel">Travel</button>
+            <button class="filter-btn" data-category="Food">Food</button>
+        </div>
+    </section>
+
+    <main class="container">
+        <div id="postsGrid" class="posts-grid">
+            </div>
+
+        <div class="pagination">
+            <button id="prevBtn" class="page-btn" disabled>&laquo; Previous</button>
+            <span id="pageIndicator">Page 1</span>
+            <button id="nextBtn" class="page-btn">Next &raquo;</button>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 The Daily Explorer. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

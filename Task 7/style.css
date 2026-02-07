@@ -1,0 +1,142 @@
+/* --- Reset & Variables --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* --- Container --- */
+.weather-container {
+    background: white;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* --- Search Bar --- */
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 1rem;
+}
+
+button {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+#locationBtn {
+    background: #6c757d;
+}
+
+/* --- Status Messages --- */
+.status-message {
+    text-align: center;
+    margin: 20px 0;
+    color: #666;
+}
+.hidden { display: none; }
+
+/* --- Current Weather --- */
+.current-weather {
+    text-align: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.weather-main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+#temperature {
+    font-size: 3.5rem;
+    color: #333;
+}
+
+#description {
+    text-transform: capitalize;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.details-grid {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.detail-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #f8f9fa;
+    padding: 10px 20px;
+    border-radius: 10px;
+    width: 45%;
+}
+
+.detail-card span { font-size: 0.85rem; color: #888; }
+.detail-card strong { font-size: 1.1rem; color: #333; }
+
+/* --- Forecast Section --- */
+.forecast-section {
+    margin-top: 20px;
+}
+
+.forecast-section h3 {
+    font-size: 1.1rem;
+    color: #444;
+    margin-bottom: 15px;
+}
+
+.forecast-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.forecast-card {
+    background: #f1f3f5;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.forecast-card p { font-size: 0.9rem; margin: 5px 0; color: #555; }
+.forecast-card img { width: 40px; height: 40px; }
+.forecast-card strong { font-size: 1rem; color: #333; }

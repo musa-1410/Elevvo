@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collapsible Sidebar Task</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="sidebar" id="sidebar">
+        <div class="logo-container">
+            <i class="fa-solid fa-layer-group logo-icon"></i>
+            <span class="logo-text">MyBrand</span>
+        </div>
+
+        <ul class="nav-links">
+            <li>
+                <a href="#">
+                    <i class="fa-solid fa-house"></i>
+                    <span class="link-text">Dashboard</span>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <i class="fa-solid fa-user"></i>
+                    <span class="link-text">Profile</span>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <span class="link-text">Analytics</span>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span class="link-text">Messages</span>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <i class="fa-solid fa-gear"></i>
+                    <span class="link-text">Settings</span>
+                </a>
+            </li>
+        </ul>
+
+        <div class="toggle-container">
+            <button class="toggle-btn" id="toggleBtn">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <h1>Welcome Back</h1>
+        <p>Click the arrow button in the sidebar or the hamburger menu on mobile to see the animation.</p>
+        
+        <button class="mobile-menu-btn" id="mobileBtn">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
